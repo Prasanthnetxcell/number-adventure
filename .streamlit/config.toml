@@ -1,0 +1,16 @@
+[server]
+# Skip the first-run email question so run.bat opens the game straight away
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#FFD23F"
+backgroundColor = "#150F33"
+secondaryBackgroundColor = "#231A4F"
+textColor = "#FFFFFF"
